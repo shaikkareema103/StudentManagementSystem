@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎓 Student Management System</h1>
+
+</header>
+
+<div class="container">
+
+    <input type="text" placeholder="Search by name..." onkeyup="liveSearch(this.value)">
+    <h3>Total Students: <span id="count">0</span></h3>
+
+    <!-- Add Student -->
+    <section class="card">
+        <h2>Add Student</h2>
+        <input type="number" id="id" placeholder="ID">
+        <input type="text" id="name" placeholder="Name">
+        <input type="number" id="age" placeholder="Age">
+        <input type="text" id="course" placeholder="Course">
+        <button onclick="addStudent()">Add Student</button>
+    </section>
+
+    <!-- Search Student -->
+    <section class="card">
+        <h2>Search Student by Name</h2>
+        <input type="text" id="searchName" placeholder="Enter name">
+        <button onclick="searchStudent()">Search</button>
+        <p id="searchResult"></p>
+    </section>
+
+    <!-- Remove Student -->
+    <section class="card">
+        <h2>Remove Student by ID</h2>
+        <input type="number" id="removeId" placeholder="Enter ID">
+        <button class="danger" onclick="removeStudent()">Remove</button>
+    </section>
+
+    <!-- Display Students -->
+    <section class="card">
+        <h2>All Students</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Course</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
